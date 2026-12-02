@@ -1,0 +1,9 @@
+{
+  "name": "israel-gov-contact",
+  "version": "0.1.0",
+  "description": "Contact Israeli government and municipal offices through their own channels: find the right office, write in Hebrew, fill the official web form (fields mapped), hand the reCAPTCHA and ID number to the user, record the reference number. Starts with the Jerusalem Mayor's office.",
+  "author": { "name": "Daniel Rosehill", "url": "https://github.com/danielrosehill" },
+  "repository": "https://github.com/danielrosehill/Israel-Gov-Contact-Plugin",
+  "license": "MIT",
+  "keywords": ["israel", "government", "municipality", "jerusalem", "mayor", "civic", "hebrew", "public-inquiry"]
+}
